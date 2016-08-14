@@ -84,7 +84,11 @@ Be sure the cluster.conf has the location of where you uploaded the my_google_ss
 
 With the three files scp uploaded to the director node and the .conf file edited to point to the location of the ssh private key just type in:
 
-go
+    # to log in to the remote node
+    ssh -i my_google_ssh_key ip_address_of_director_node
+    # to run the creation script 
+    $ ./go_script_to_create_cluster.sh
+
 
 You will have time for the libation of your choice.  GCE finishes in between 30 minutes to an hour.  AWS is slower, typically around an hour.  Yes, this isn't quite "instant" but compared to installing your own hardware it is amazingly fast.
 
