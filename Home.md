@@ -30,9 +30,11 @@ The projectID is found here:
 [[https://github.com/git4impatient/images/blob/master/projectname.jpg]]
 
 The serviceID is generated here, be sure to save the json file, we will use it for generating the cluster.
-[[https://github.com/git4impatient/images/blob/master/ServiceAccount.jpg]]
+[[https://github.com/git4impatient/images/blob/master/serviceAccount.jpg]]
 
-The ssh.key file is generated here:
+The ssh.key file is generated with the following command:
+
+    ssh-keygen -f ~/.ssh/my_google_ssh_key -t rsa
 
 You'll also have to decide what region you want to use, the example uses us-east1
 With these parameters copy the configuration file found here and update with your values:
@@ -50,8 +52,14 @@ This doesn't need to be a large instance.  Two cores, 8 gig ram, 15gig root file
 
 Create this computer using the admin console of GCE or AWS. 
 
-For GCE your screen will look like this.  Note the use of Ce
+For GCE your screen will look like this.  This example show setting the 
+- hostname
+- zone
+- size of the node at 2 vCPUs and 7.5 GB ram
+- a 19Gig hard disk of standard storage (not SSD)
+- Linux CentOS6 for the OS
 
+[[https://github.com/git4impatient/images/blob/master/createDirectorNode.jpg]]
 
 If you are running Linux locally you don't have to create the remote node to instantiate the cluster.  Just install Cloudera Director locally, and then run the bootstrap command.  This is documented in the "go" script.  Effectively you are running "go" from your local machine.
 https://github.com/git4impatient/GATK4onCloudera/blob/master/go_script_to_create_cluster.sh
