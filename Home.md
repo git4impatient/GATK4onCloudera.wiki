@@ -61,6 +61,10 @@ For GCE your screen will look like this.  This example show setting the
 
 [[https://github.com/git4impatient/images/blob/master/createDirectorNode.jpg]]
 
+
+Click on the blue "create" button on the bottom of the screen and wait for the node to be created by GCE. 
+
+
 If you are running Linux locally you don't have to create the remote node to instantiate the cluster.  Just install Cloudera Director locally, and then run the bootstrap command.  This is documented in the "go" script.  Effectively you are running "go" from your local machine.
 https://github.com/git4impatient/GATK4onCloudera/blob/master/go_script_to_create_cluster.sh
 
@@ -69,7 +73,16 @@ https://github.com/git4impatient/GATK4onCloudera/blob/master/go_script_to_create
 You'll need to upload the cluster.conf file you edited with your values above, the script called "go", and the private SSH key. 
 The "go" script is found here: https://github.com/git4impatient/GATK4onCloudera/blob/master/go_script_to_create_cluster.sh
 
-With those in place, and the .conf file edited to point to the location of the ssh private key just type in:
+Once you've edit the .conf file you need to copy it to the cloud node.  The command will look something like this:
+
+    scp -i my_google_ssh_key go_script_to_create_cluster.sh  ip_address_of_director_node:
+    scp -i my_google_ssh_key my_cluster.conf  ip_address_of_director_node:
+    scp -i my_google_ssh_key my_google_ssh_key  ip_address_of_director_node:
+
+Be sure the cluster.conf has the location of where you uploaded the my_google_ssh_key eg /home/myuser/my_google_ssh_key and not the location of  my_google_ssh_key on your local workstation.
+
+
+With the three files scp uploaded to the director node and the .conf file edited to point to the location of the ssh private key just type in:
 
 go
 
