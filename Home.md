@@ -21,11 +21,16 @@ Let's assume you've provided your charge card to the cloud provider and you have
 
 -GCE
 
-For GCE you'll need your ProjectID, serviceID, JSON key, and ssh.key file.  
-The projectID is found here:
-[[images/projectname.jpg]]
+For GCE you'll need your ProjectID, serviceID, JSON key, and ssh.key file.  The documentation is found here:
+ https://www.cloudera.com/documentation/director/latest/topics/director_gcp_config_tools.html
 
-The serviceID is generated here:
+The three critical pieces for generating the cluster are:
+
+The projectID is found here:
+[[https://github.com/git4impatient/images/blob/master/projectname.jpg]]
+
+The serviceID is generated here, be sure to save the json file, we will use it for generating the cluster.
+[[https://github.com/git4impatient/images/blob/master/ServiceAccount.jpg]]
 
 The ssh.key file is generated here:
 
