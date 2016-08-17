@@ -36,6 +36,9 @@ The ssh.key file is generated with the following command:
 
     ssh-keygen -f ~/.ssh/my_google_ssh_key -t rsa
 
+If you have multiple ssh keys and need to make sure you're using the correct key, see this GCE documentation:
+https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys#instance-only
+
 You'll also have to decide what region you want to use, the example uses us-east1
 With these parameters copy the configuration file found here and update with your values:
 https://github.com/git4impatient/GATK4onCloudera/blob/master/clouderaDirectorGoogleCloud.conf
