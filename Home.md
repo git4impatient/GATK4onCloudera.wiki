@@ -9,7 +9,6 @@ Amazon Web Services(AWS): https://aws.amazon.com/
 - Prepare the configuration files
 - Create a virtual computer in the cloud
 - Log into that node and run the appropriate cluster creation script
-- Upgrade the cluster to Java8
 - Install GATK4
 - Solve your genomic challenge with GATK :-)
 
@@ -95,12 +94,14 @@ With the three files scp uploaded to the director node and the .conf file edited
 
 You will have time for the libation of your choice.  GCE finishes in between 30 minutes to an hour.  AWS is slower, typically around an hour.  Yes, this isn't quite "instant" but compared to installing your own hardware it is amazingly fast.
 
-- Upgrade the cluster to Java8 AND Install GATK4
+- Install GATK4
 
-Log into one of the worker nodes in the cluster, I typically use the last-created-node shown in the cloud console.  The steps for Java8 and GATK4 are documented here:
-https://github.com/git4impatient/GATK4onCloudera/blob/master/commandLineWorkingSession
+Log into one of the worker nodes in the cluster, I typically use the last-created-node shown in the cloud console.  Clone this script to your current directory to install GATK4:
+git clone https://github.com/git4impatient/GATK4onCloudera
+cd GATK4onCloudera/
+bash ./goInstallGATK4.sh
 
-There are less than 100 lines in the script/working session and many of them are comments. I'd suggest cutting and pasting to the command line.  If you are uncertain about what a particular command is doing it would be a good idea to get help from someone with Linux skills.  Cloudera help is available here: http://community.cloudera.com/ and of course there is subscription support: http://www.cloudera.com/services-support.html
+Cloudera help is available here: http://community.cloudera.com/ and of course there is subscription support: http://www.cloudera.com/services-support.html
 
 - Solve your genomic challenge with GATK :-)
 
