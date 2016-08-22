@@ -96,7 +96,14 @@ You will have time for the libation of your choice.  GCE finishes in between 30 
 
 - Install GATK4
 
-Log into one of the worker nodes in the cluster, I typically use the last-created-node shown in the cloud console.  Clone this script to your current directory to install GATK4:
+Log into one of the worker nodes in the cluster, I typically use the last-created-node shown in the cloud console.  In the image below you can see the highest value of the internal IP address and the corresponding external address. For the cluster below you would log in with
+
+    ssh -i martygooglecloud.key 104.196.33.15
+
+[[https://github.com/git4impatient/images/blob/master/findDataNode.jpg]]
+
+
+ Clone this script to your current directory to install GATK4:
 git clone https://github.com/git4impatient/GATK4onCloudera
 cd GATK4onCloudera/
 bash ./goInstallGATK4.sh
