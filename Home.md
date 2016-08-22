@@ -40,7 +40,7 @@ https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys#instanc
 
 You'll also have to decide what region you want to use, the example uses us-east1
 With these parameters copy the configuration file found here and update with your values:
-https://github.com/git4impatient/GATK4onCloudera/blob/master/clouderaDirectorGoogleCloud.conf
+https://github.com/git4impatient/GATK4onCloudera/blob/master/ClouderaDirectorGCE_Cluster.conf
 
 -AWS
 
