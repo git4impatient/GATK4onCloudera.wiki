@@ -100,12 +100,12 @@ Log into one of the worker nodes in the cluster, I typically use the last-create
 
     ssh -i martygooglecloud.key 104.196.33.15
 
-You could also use the console or the GCP command line tools to log into the node.
+You could also use the console or the GCP command line tools to log into the node. Click on the button labeled "SSH" an you'll get a command prompt on that node.
 
 [[https://github.com/git4impatient/images/blob/master/findDataNode.jpg]]
 
 
- Clone this script to your current directory to install GATK4:
+ From the command prompt you want to clone this git project to your current directory to install GATK4:
 
     git clone https://github.com/git4impatient/GATK4onCloudera
     cd GATK4onCloudera/
